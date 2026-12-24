@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manuel Serranò — Cybersecurity &amp; Linux Systems Portfolio</title>
+  <meta name="description" content="Personal portfolio and extended CV of Manuel Serranò — M.Sc. Cybersecurity student at University of Turin, Linux systems builder, and software engineer.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- STICKY NAVIGATION -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>MS // MANUEL SERRANÒ</span>
+      </a>
+      <div class="nav-links">
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#journey" data-i18n="nav_journey">Journey</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btn-en" class="lang-btn active" onclick="setLang('en')">EN</button>
+          <button id="btn-it" class="lang-btn" onclick="setLang('it')">IT</button>
+        </div>
+        <a id="navCvBtn" href="assets/CV_Manuel_Serrano_EN.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-i18n="nav_cv">CV PDF</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header id="top" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero_eyebrow">CYBERSECURITY M.SC. · LINUX &amp; SYSTEMS ENGINEER</span>
+        </div>
+        <h1>Manuel Serranò</h1>
+        <p class="hero-lead" data-i18n="hero_lead">
+          Computer Science graduate (<strong>103/110</strong>) and <strong>Cybersecurity M.Sc.</strong> student at the University of Turin. I build network defense tools, custom Linux environments, self-hosted Raspberry Pi infrastructure, and low-latency AI desktop systems.
+        </p>
+
+        <div class="cta-row">
+          <a href="assets/CV_Manuel_Serrano_EN.pdf" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="cta_cv_en">↓ Download CV (EN)</a>
+          <a href="assets/CV_Manuel_Serrano_IT.pdf" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="cta_cv_it">↓ Scarica CV (IT)</a>
+          <a href="https://github.com/Meinuelss" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat">
+            <span class="stat-val">103/110</span>
+            <span class="stat-lbl" data-i18n="stat_bsc">B.Sc. CS · UniTo</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val">99.60%</span>
+            <span class="stat-lbl" data-i18n="stat_nips">Edge-NIPS Accuracy</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val">Serie B</span>
+            <span class="stat-lbl" data-i18n="stat_sport">National Volleyball</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val" data-i18n="stat_city">Turin, IT</span>
+            <span class="stat-lbl" data-i18n="stat_loc">University of Turin</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="avatar-ring">
+          <img src="assets/avatar.jpg" alt="Manuel Serranò">
+        </div>
+        <div class="terminal-card">
+          <div class="term-dots"><i></i><i></i><i></i><span>manu@arch-thinkpad</span></div>
+          <pre><code><span class="c-teal">$</span> whoami
+manuel_serrano · cybersecurity_msc
+<span class="c-teal">$</span> cat focus.txt
+- Network Security &amp; Edge NIPS
+- Arch Linux / Hyprland / PipeWire
+- Python Async · C POSIX · Homelab</code></pre>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- FEATURED PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker" data-i18n="proj_kicker">01 // FEATURED ENGINEERING WORK</span>
+          <h2 data-i18n="proj_title">Projects &amp; Deep Dives</h2>
+          <p class="sec-desc" data-i18n="proj_desc">
+            Real systems built, deployed, and used daily across Linux workstations, edge Raspberry Pi hardware, and network security labs.
+          </p>
+        </div>
+
+        <!-- Project 1: J.A.R.V.I.S. 3.0 -->
+        <article class="project-feature">
+          <div class="pf-media">
+            <img src="assets/jarvis_hud.png" alt="J.A.R.V.I.S. 3.0 Voice HUD on Hyprland" onclick="openLightbox(this.src, this.alt)">
+            <span class="media-caption" data-i18n="cap_jarvis">Quickshell QML Arc Reactor HUD on vertical monitor · click to zoom</span>
+          </div>
+          <div class="pf-body">
+            <div class="pf-top">
+              <span class="badge badge-teal">VOICE AI · SYSTEMS</span>
+              <span class="pf-year">2026</span>
+            </div>
+            <h3>J.A.R.V.I.S. 3.0 — Voice &amp; Text Desktop HUD Assistant</h3>
+            <p data-i18n="p_jarvis_intro">
+              A modular, low-latency personal assistant for Arch Linux + Hyprland featuring real-time WebRTC echo cancellation, local ONNX wake-word &amp; VAD, 3-tier hybrid execution, and a responsive QML HUD.
+            </p>
+            <ul class="pf-list">
+              <li data-i18n="p_jarvis_b1"><strong>Audio Engineering:</strong> Solved a +6136 hardware DC offset with PipeWire WebRTC AEC3 high-pass filtering and built live barge-in interruption while speaking.</li>
+              <li data-i18n="p_jarvis_b2"><strong>3-Tier Hybrid Brain:</strong> ~10ms local deterministic playbook, Groq native function calling with 60s failover rotation across 3 models, and deep agent escalation for coding/Notion MCP.</li>
+              <li data-i18n="p_jarvis_b3"><strong>Real Integrations:</strong> Multi-account Gmail &amp; Google Calendar OAuth2 (0-API local send confirmation), 0.2s cached full-text search across 700+ university PDFs, parallel morning briefing, and <code>udev</code> USB-dock lifecycle automation.</li>
+            </ul>
+            <div class="tech-pills">
+              <span>Python asyncio</span><span>PipeWire AEC3</span><span>ONNX</span><span>Groq LLM</span><span>OAuth2</span><span>Quickshell QML</span><span>systemd / udev</span>
+            </div>
+            <div class="pf-links">
+              <a href="https://github.com/Meinuelss/jarvis-voice-hud" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View on GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Raspberry Pi 5 Homelab Dashboard -->
+        <article class="project-feature reverse">
+          <div class="pf-media">
+            <img src="assets/homelab_dash.png" alt="Raspberry Pi 5 Homelab Telemetry Dashboard" onclick="openLightbox(this.src, this.alt)">
+            <span class="media-caption" data-i18n="cap_homelab">Live SVG Telemetry Dashboard running on Raspberry Pi 5 · click to zoom</span>
+          </div>
+          <div class="pf-body">
+            <div class="pf-top">
+              <span class="badge badge-cyan">HOMELAB · MONITORING</span>
+              <span class="pf-year">2026</span>
+            </div>
+            <h3>Raspberry Pi 5 Homelab Dashboard &amp; Discord Alerts</h3>
+            <p data-i18n="p_lab_intro">
+              A zero-dependency real-time web dashboard and proactive health monitor built entirely with Python 3 stdlib (~15 MB RAM, &lt;0.2% CPU) and a self-contained SVG interface accessible globally via Tailscale.
+            </p>
+            <ul class="pf-list">
+              <li data-i18n="p_lab_b1"><strong>Zero-Bloat Telemetry:</strong> Direct <code>/proc</code>, <code>/sys</code>, and <code>vcgencmd</code> sampling in a 2s background collector thread serving live radial gauges and 2-minute CPU/RAM sparklines.</li>
+              <li data-i18n="p_lab_b2"><strong>Pi-hole v6 &amp; Syncthing Control:</strong> 24h DNS query charts, Tailscale client hostname resolution, 1-click Pi-hole pause/resume, and Syncthing TLS REST sync monitoring.</li>
+              <li data-i18n="p_lab_b3"><strong>Proactive Alerting:</strong> <code>systemd</code> 10-minute timer firing rich Discord Webhook embeds on thermal/disk/service anomalies with 6-hour anti-spam cooldown and automatic recovery alerts.</li>
+            </ul>
+            <div class="tech-pills">
+              <span>Python 3 stdlib</span><span>SVG / Vanilla JS</span><span>Pi-hole v6 API</span><span>Syncthing TLS</span><span>Tailscale</span><span>Discord Webhooks</span>
+            </div>
+            <div class="pf-links">
+              <a href="https://github.com/Meinuelss/rpi-homelab-dashboard" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View on GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary Projects Grid: Edge-NIPS + Dotfiles + Uni Projects -->
+        <div class="cards-grid-2">
+          <article class="card">
+            <div class="pf-top">
+              <span class="badge badge-emerald">B.SC. THESIS · SECURITY</span>
+              <span class="pf-year">2025 – 2026</span>
+            </div>
+            <h3>Edge-NIPS — Real-Time Intrusion Prevention on Raspberry Pi</h3>
+            <p data-i18n="p_nips_desc">
+              Curricular internship &amp; Bachelor's thesis at the Department of Computer Science (UniTo). Designed a lightweight Python NIPS running on edge Raspberry Pi hardware to detect and block volumetric DoS and HTTPS Flood attacks (L3/L4) in real time.
+            </p>
+            <div class="metric-callout">
+              <strong data-i18n="p_nips_metric">99.60% Classification Accuracy</strong>
+              <span data-i18n="p_nips_sub">Random Forest trained on real network flows · millisecond edge inference</span>
+            </div>
+            <div class="tech-pills">
+              <span>Python</span><span>Scikit-Learn</span><span>Random Forest</span><span>Traffic Analysis</span><span>Raspberry Pi</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="pf-top">
+              <span class="badge badge-indigo">LINUX · DESKTOP SHELL</span>
+              <span class="pf-year">2025 – 2026</span>
+            </div>
+            <h3>Arch Linux Workstation, Custom Quickshell &amp; CLI Toolkit</h3>
+            <p data-i18n="p_dot_desc">
+              End-to-end ThinkPad T14 Gen 2a workstation setup on Arch Linux + Hyprland Lua: custom 4-section graphical Quickshell sidebar, 15+ live-reloading <code>fzf</code> CLI utilities, AirDrop-style Taildrop sharing, and low-level hardware fixes (AMD MST sleep hook &amp; PipeWire F4 mic-LED sync).
+            </p>
+            <div class="tech-pills">
+              <span>Arch Linux</span><span>Hyprland Lua</span><span>Quickshell QML</span><span>fzf</span><span>Taildrop</span><span>Bash / Python</span>
+            </div>
+            <div class="pf-links">
+              <a href="https://github.com/Meinuelss/dotfiles" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View on GitHub ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-section-title" data-i18n="uni_title">Selected University Coursework</h3>
+        <div class="cards-grid-3">
+          <div class="mini-card">
+            <span class="mini-tag">Operating Systems · C · 2025</span>
+            <h4 data-i18n="uni_os_t">Multi-Process POSIX Simulation</h4>
+            <p data-i18n="uni_os_d">Concurrent Linux process architecture using POSIX semaphores, shared memory segments, and safe IPC synchronization.</p>
+          </div>
+          <div class="mini-card">
+            <span class="mini-tag">Software Engineering · Java · 2026</span>
+            <h4 data-i18n="uni_java_t">Modular Java Applications</h4>
+            <p data-i18n="uni_java_d">Clean object-oriented architecture applying classic Design Patterns and decoupled inter-module messaging.</p>
+          </div>
+          <div class="mini-card">
+            <span class="mini-tag">Algorithms Lab · C · 2024–2025</span>
+            <h4 data-i18n="uni_alg_t">Algorithms &amp; Data Structures</h4>
+            <p data-i18n="uni_alg_d">Low-level C implementations of graph algorithms, hash tables, balanced trees, and dynamic programming.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY: EDUCATION, EXPERIENCE & SPORTS -->
+    <section id="journey" class="section section-alt">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker" data-i18n="j_kicker">02 // BACKGROUND</span>
+          <h2 data-i18n="j_title">Education, Experience &amp; Sports</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-entry">
+            <div class="tl-date">Sep 2026 – Present</div>
+            <div class="tl-card">
+              <h3 data-i18n="j_msc_t">M.Sc. in Cybersecurity</h3>
+              <div class="tl-sub">University of Turin (UniTo)</div>
+              <p data-i18n="j_msc_d">Graduate studies focused on Network Architecture, Confidential Computing, Identity &amp; Access Management, and Distributed Systems Security.</p>
+            </div>
+          </div>
+
+          <div class="tl-entry">
+            <div class="tl-date">A.Y. 2025 / 2026</div>
+            <div class="tl-card">
+              <h3 data-i18n="j_int_t">Curricular Internship — Edge-NIPS Network Security</h3>
+              <div class="tl-sub" data-i18n="j_int_s">Department of Computer Science, University of Turin</div>
+              <p data-i18n="j_int_d">Built a real-time L3/L4 intrusion prevention prototype on Raspberry Pi combining packet flow feature extraction with Random Forest classification (99.60% accuracy).</p>
+            </div>
+          </div>
+
+          <div class="tl-entry">
+            <div class="tl-date">Sep 2023 – Jul 2026</div>
+            <div class="tl-card">
+              <h3 data-i18n="j_bsc_t">B.Sc. in Computer Science — 103 / 110</h3>
+              <div class="tl-sub">University of Turin (UniTo)</div>
+              <p data-i18n="j_bsc_d">Graduated on schedule with experimental thesis on Edge-NIPS while competing nationally in Serie B volleyball.</p>
+            </div>
+          </div>
+
+          <div class="tl-entry">
+            <div class="tl-date">2022 – Present</div>
+            <div class="tl-card">
+              <h3 data-i18n="j_vb_t">Semi-Professional Volleyball Athlete — Serie B</h3>
+              <div class="tl-sub" data-i18n="j_vb_s">Pallavolo Sant'Anna · Italian National Serie B League</div>
+              <p data-i18n="j_vb_d">Competing at national level alongside a full CS/Cybersecurity degree — forged high discipline, resilience under pressure, and team coordination.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker" data-i18n="sk_kicker">03 // STACK</span>
+          <h2 data-i18n="sk_title">Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3 data-i18n="sk_lang">Languages</h3>
+            <div class="tech-pills">
+              <span class="hi">Python (Advanced)</span><span class="hi">C (Advanced)</span>
+              <span>Java</span><span>Bash</span><span>SQL</span><span>QML</span><span>HTML / CSS / JS</span>
+            </div>
+          </div>
+          <div class="skill-box">
+            <h3 data-i18n="sk_sec">Security &amp; Networking</h3>
+            <div class="tech-pills">
+              <span class="hi">Network Security</span><span class="hi">NIPS / DoS Mitigation</span>
+              <span>Traffic Analysis</span><span>Tailscale VPN</span><span>Pi-hole DNS</span><span>OAuth2</span><span>SSH</span>
+            </div>
+          </div>
+          <div class="skill-box">
+            <h3 data-i18n="sk_sys">Linux &amp; Infrastructure</h3>
+            <div class="tech-pills">
+              <span class="hi">Arch Linux</span><span class="hi">systemd &amp; udev</span>
+              <span>Debian / RPi OS</span><span>Docker &amp; Compose</span><span>Hyprland / Wayland</span><span>PipeWire</span><span>Git</span>
+            </div>
+          </div>
+          <div class="skill-box">
+            <h3 data-i18n="sk_ai">AI, Audio &amp; Edge</h3>
+            <div class="tech-pills">
+              <span class="hi">Scikit-Learn</span><span class="hi">LLM Function Calling</span>
+              <span>ONNX Runtime</span><span>Local PDF RAG</span><span>Raspberry Pi 5</span><span>Arduino / ESP32</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-wrap">
+        <div class="sec-head" style="text-align:center;margin-bottom:28px;">
+          <span class="sec-kicker" data-i18n="ct_kicker">04 // GET IN TOUCH</span>
+          <h2 data-i18n="ct_title">Let's Connect</h2>
+          <p class="sec-desc" style="margin:8px auto 0;" data-i18n="ct_desc">
+            Open to cybersecurity internships, junior Linux/systems engineering roles, and interesting technical collaborations.
+          </p>
+        </div>
+
+        <div class="contact-cards">
+          <a href="mailto:manuelserrano.it@gmail.com" class="contact-card">
+            <span class="cc-lbl">Email</span>
+            <strong>manuelserrano.it@gmail.com</strong>
+          </a>
+          <a href="https://github.com/Meinuelss" target="_blank" rel="noopener" class="contact-card">
+            <span class="cc-lbl">GitHub</span>
+            <strong>github.com/Meinuelss ↗</strong>
+          </a>
+          <a href="assets/CV_Manuel_Serrano_EN.pdf" target="_blank" rel="noopener" class="contact-card">
+            <span class="cc-lbl">Curriculum Vitae</span>
+            <strong data-i18n="ct_dl">Download PDF (EN) ↓</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-inner">
+      <span>© 2026 Manuel Serranò · Built with zero frameworks</span>
+      <span class="foot-mono">Turin, Italy · Cybersecurity M.Sc.</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX FOR SCREENSHOTS -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="">
+    <p id="lightbox-cap"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
