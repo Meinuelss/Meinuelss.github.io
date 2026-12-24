@@ -156,6 +156,15 @@ h1 {
   margin-bottom: 24px;
 }
 
+/* ABOUT */
+.about-body p {
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+.about-body p:last-child { margin-bottom: 0; }
+.about-body strong { color: var(--text); font-weight: 600; }
+
 /* PROJECTS */
 .project { margin-bottom: 42px; }
 .project:last-of-type { margin-bottom: 28px; }
