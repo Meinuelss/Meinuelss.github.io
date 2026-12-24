@@ -238,6 +238,8 @@ h1 {
 .clean-list li { margin-bottom: 6px; }
 .clean-list li:last-child { margin-bottom: 0; }
 .clean-list strong { color: var(--text); font-weight: 600; }
+.clean-list a { color: var(--text); font-weight: 600; text-decoration: none; }
+.clean-list a:hover { text-decoration: underline; }
 
 /* SWISS TIMELINE ROWS */
 .rows { display: flex; flex-direction: column; gap: 22px; }
