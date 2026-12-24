@@ -105,18 +105,18 @@
       <article class="project">
         <div class="proj-head">
           <h3>
-            <a href="https://github.com/Meinuelss/rpi-homelab-dashboard" target="_blank" rel="noopener">Raspberry Pi 5 Homelab Dashboard &amp; Alerting ↗</a>
+            <a href="https://github.com/Meinuelss/rpi-homelab-dashboard" target="_blank" rel="noopener">Raspberry Pi 5 Homelab — Telemetria, Bot Discord &amp; Self-Hosting ↗</a>
           </h3>
           <span class="meta">Open Source · 2026</span>
         </div>
         <p data-i18n="p_lab">
-          Dashboard di telemetria web che gira 24/7 sul mio Raspberry Pi 5 senza Docker né librerie esterne: solo Python 3 stdlib (~15 MB di RAM) e un singolo file HTML/SVG accessibile via Tailscale. Leggendo direttamente <code>/proc</code>, <code>/sys</code>, l'API v6 di Pi-hole e l'API REST TLS di Syncthing mostra in tempo reale risorse, grafici DNS 24h (con pausa/riattivazione rapida del filtro) e stato backup. Un timer <code>systemd</code> esegue controlli ogni 10 minuti e invia avvisi su Discord in caso di temperature alte, disco pieno o servizi fermi.
+          Infrastruttura personale 24/7 su Raspberry Pi 5 raggiungibile via Tailscale, con console di telemetria web zero-dipendenze in Python 3 stdlib (~15 MB di RAM) e singolo HTML/SVG. Monitora <code>/proc</code>, <code>/sys</code>, Pi-hole v6, Syncthing TLS e <strong>Navidrome</strong> (streaming musicale self-hosted OpenSubsonic per desktop e iOS). Include alert automatici via <code>systemd</code> timer e un <strong>bot Discord asincrono</strong> (<code>discord.py</code>) con whitelist rigorosa su User ID (principio del privilegio minimo, nessuna shell arbitraria) per controllare da remoto Pi-hole, log <code>journalctl</code>, rescan Syncthing e automazione della libreria media.
         </p>
         <figure class="shot">
           <img src="assets/homelab_dash.png" alt="Dashboard telemetrica del Raspberry Pi 5" onclick="openLightbox(this.src, this.alt)">
-          <figcaption data-i18n="cap_lab">Dashboard live servita direttamente dal Raspberry Pi 5 — clicca per ingrandire.</figcaption>
+          <figcaption data-i18n="cap_lab">Console live servita direttamente dal Raspberry Pi 5 — clicca per ingrandire.</figcaption>
         </figure>
-        <p class="stack-line">Python 3 stdlib · HTML / SVG / JS · Pi-hole v6 API · Syncthing REST · Tailscale · Discord Webhooks</p>
+        <p class="stack-line">Python 3 stdlib · discord.py · Navidrome · Pi-hole v6 API · Syncthing REST · Tailscale · systemd</p>
       </article>
 
       <!-- 4. Dotfiles -->
